@@ -40,7 +40,7 @@ void test(int);
 
 int main()
 {
-    int x   =4;
+    int x   =   4;
   std::cout << "Hello World!" << std::endl;
   std::cout << isEven(x) << std::endl;
   return 0;
@@ -76,10 +76,13 @@ int main()
 1. Open "hello.cpp" file.
 2. Select all text on line 8.
 3. Start **Format** option from context menu in the Editor;
-4. Check that the file content after formatting selected code was changed from ```    int x   =4;``` to```  int x =4;```
+4. Check that the file content after formatting selected code was changed to:
+```cpp
+  int x = 4;
+```
 5. Open "iseven.cpp" file.
-5. Click anywhere is file to unselect text and start **Format** option from context menu again.
-4. Check that the file content after full file formatting was changed to:
+6. Click anywhere is file to unselect text and start **Format** option from context menu again.
+7. Check that the file content after full file formatting was changed to:
 ```cpp
 int isEven(int x) { return x % 2 == 0; }
 ```
