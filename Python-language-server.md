@@ -42,30 +42,30 @@ def add(a, b):
 * **Autocomplete feature**
 1. Open "main.py".
 2. In the last line type code fragment like ``` myobjectx = MyClass() ```.
-3. Press **ENTER** button, type "myobjectx." and than **Ctrl**+**Space** buttons. Make sure that function, var and variable fields are available from the class in the proposal menu.
+3. Press **ENTER** button, type "myobjectx." and than **Ctrl**+**Space** buttons. Make sure that **function**, **var** and **variable** fields are available from the class in the proposal menu.
 4. Delete added lines
 
 * **Find definition feature**
 1. Open "calc.py".
-2. Set cursor to 3:15 position and invoke Assistant -> **Find Definition**. The "main.py" file should be opened and add function add should be selected.
-3. Close the "main.py" file. And repeat previous step using F4 key instead of **Assistant** -> **Find Definitio**n invocation.
+2. Set cursor to **3:15** position and invoke **Assistant** -> **Find Definition**. The "main.py" file should be opened and **add** function should be selected.
+3. Close the "main.py" file. Repeat previous step using F4 key instead of **Assistant** -> **Find Definition** invocation.
 
 * **Code validation feature, Comment line, Hover**
 1. Open "calc.py".
-2. Move cursor in 1:1 position.
+2. Move cursor in **1:1** position.
 3. Type any symbol there and check that error marker is appeared. Click on error marker - the proposal widget should be show ``` invalid syntax ``` message. 
 4. Restore content. Error marker should disappear.
 5. Add empty line in the end of file and press **SPACE** button. Make sure that warning marker with message: ``` W293 blank line contains whitespace ``` in line 5 is present.
 6. Delete this line. The warning marker should disappear.
 7. Move cursor in line 3 position and comment this line by **Ctrl**+**/** buttons.
-8. Text in line 3 was changed from ``` var2 = main.add(100, 200) ``` to ``` #var2 = main.add(100, 200) ```.
+8. Check that text in line 3 was changed from ``` var2 = main.add(100, 200) ``` to ``` #var2 = main.add(100, 200) ```.
 9. Uncomment this line by **Ctrl**+**/** buttons.
 
 * **Format code feature**
 1. Open "towers.py".
 2. Select all text on line 7.
 3. Start **Format** option from context menu;
-4. Check that the file content after formatting selected code is:
+4. Check that the file content after formatting selected code was changed to:
 ```python
 def towers(i, start, finish, middle):
     if i > 0:
@@ -78,7 +78,7 @@ towers(5, 'X', 'Z', 'Y')
 
 ```
 5. Click anywhere is file to unselect text and start **Format** option from context menu again.
-4. Check that the file content after full file formatting is:
+4. Check that the file content after full file formatting was changed to:
 ```python
 def towers(i, start, finish, middle):
     if i > 0:
