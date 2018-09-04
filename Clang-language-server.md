@@ -1,0 +1,100 @@
+### Preconditions:
+
+1. Create workspace from the **Python** stack with **console-python3-simple** project.
+2. Enable **Python** language server in the **Installers** tab and start the workspace.
+3. Create "**hello.cc**" file with content:
+``` cpp
+#include <iostream>
+ 
+int main()
+{
+  std::cout << "Hello World!" << std::endl;
+  return 0;
+}
+
+```
+4. Create “**iseven.h**” file with content:
+``` cpp
+#ifndef VARIABLE
+#define VARIABLE
+
+int isEven(int arg);
+
+#endif
+
+```
+5. Create "**iseven.cpp**" with content:
+``` cpp
+                  int isEven(int x)     {
+    return x % 2 ==               0;
+                    }
+
+```
+
+6. Create "**hello.cpp**" with content:
+``` cpp
+#include <iostream>
+#include "iseven.h"
+
+void test(int);
+
+int main()
+{
+  int x = 4;
+  std::cout << "Hello World!" << std::endl;
+  std::cout << isEven(x) << std::endl;
+  return 0;
+}
+
+```
+
+### Testing process
+
+* **Language server initialization**
+
+1. From the project open "main.py" file.
+2. Check ```Finished language servers initialization, file path '/console-cpp-simple/hello.cc``` message in the **dev-machine** console.
+
+* **Autocomplete feature**
+1. Open "hello.cc" file.
+2. In the last line type code fragment like ``` myobjectx = MyClass() ```.
+3. Press **ENTER** button, type "myobjectx." and than **Ctrl**+**Space** buttons. Make sure that **function**, **var** and **variable** fields are available from the class in the proposal menu.
+4. Delete added lines
+
+* **Find definition feature**
+1. Open "hello.cpp" file.
+2. Set cursor to **10:20** position and invoke **Assistant** -> **Find Definition**. The "iseven.h" file should be opened and **add** function should be selected.
+3. Close the "iseven.h" file. Repeat previous step using F4 key instead of **Assistant** -> **Find Definition** invocation.
+
+* **Code validation feature, Comment line**
+1. Open "hello.cc" file.
+2. Add a new line in line 6. Type `std::`. Make sure that error marker with ```expected unqualified-id``` message appears. 
+3. Type ```std::cou``` and launch code assistant by Ctrl+Space. Select ```cout Outstream``` from the proposal menu. Type ```<< "Hello World!;"``` Make sure that there is no any errors. 
+4. Erase ```std::```. Make sure that error marker appears in line 7. Add ```using namespace std;```in the line 4. Make sure that there is no any errors.
+
+* **Format code feature**
+1. Open "iseven.cpp" file.
+3. Start **Format** option from context menu in the Editor;
+4. Check that the file content after formatting selected code was changed to:
+``` cpp
+int isEven(int x) { return x % 2 == 0; }
+```
+5. Click anywhere is file to unselect text and start **Format** option from context menu again.
+4. Check that the file content after full file formatting was changed to:
+```cpp
+
+```
+
+**Rename**
+1. Open "hello.cpp" file.
+2. Select "x" variable.
+3. Start **Rename** feature by **Ctrl+F6** or from **Assistant** menu.
+4. Type new variable name.
+5. Check that the variable name was changed.
+
+**Signature Help**
+1. Open "hello.cpp" file.
+2. Add a new line in line 6.
+3. Type ```isEven``` on line 4.
+4. Type '(' symbol and wait for hover popup with ```isEven(int arg)->int``` text.
+5. Delete added line.
