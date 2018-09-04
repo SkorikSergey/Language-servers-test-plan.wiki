@@ -227,8 +227,8 @@ status:
 
 * **Code validation feature, Comment line**
 1. Open "deployment.yaml" file.
-2. Add **'k'** symbol to 1,1 position and check that error marker is appeared. 
-3. Click on error marker and check **'Unexpected property kkind'** message.
+2. Add **'a'** symbol to **1:1** position and check that error marker is appeared. 
+3. Click on error marker and check ```Unexpected property aapiVersion``` message.
 4. Restore content. Error marker should disappear. 
 
 * **Hover feature**
