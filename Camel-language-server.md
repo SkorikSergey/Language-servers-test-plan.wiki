@@ -70,34 +70,28 @@
 
 * **Language server initialization**
 
-1. From the project open "main.py" file.
-2. Check ``` Finished language servers initialization, file path '/console-python3-simple/main.py' ``` message in the **dev-machine** console.
+1. From the project open "camel.xml" file.
+2. Check ``` Finished language servers initialization, file path '/web-java-spring/camel.xml' ``` message in the **dev-machine** console.
 
 * **Autocomplete feature**
-1. Open "main.py" file.
-2. In the last line type code fragment like ``` myobjectx = MyClass() ```.
-3. Press **ENTER** button, type "myobjectx." and than **Ctrl**+**Space** buttons. Make sure that **function**, **var** and **variable** fields are available from the class in the proposal menu.
-4. Delete added lines
+1. Open "camel.xml" file.
+2. Move to 37:21 position and invoke **Ctrl** + **Space**. Select ``` timer:timerName ``` from the proposal menu. Check document docker window. 
+3. Make sure that content like: ``` The timer component is used for generating message exchanges when a timer fires. ```` is present. Paste the selected content (timer:timerName) from codeassist.
+4. Type ?. Invoke codeassistant again by **Ctrl** + **Space**. Make sure that ``` fixedRate=false ``` fragment has been pasted properly.
+5. Type ``` &amp; ```. Invoke **codeassistant**, select ``` exchangePatterninto ``` proposal menu. Invoke **Ctrl** + **Space** again. Paste ``` InOnly ``` param.
+6. Check that content of line 37 is ```       <from uri="timer:timer:timerName?fixedRate=false&amp;exchangePattern=InOnly"/> ```
 
-* **Code validation feature, Comment line**
-7. Move cursor in line 3 position and comment this line by **Ctrl**+**/** buttons.
-8. Check that text in line 3 was changed from ``` var2 = main.add(100, 200) ``` to ``` #var2 = main.add(100, 200) ```.
-9. Uncomment this line by **Ctrl**+**/** buttons.
+* **Hover feature**(depends on Autocomplete step)
+1. Open "camel.xml" file.
+2. Move mouse pointer on position **37:26**.
+3. Wait hover popup is appeared with text ``` The timer component is used for generating message exchanges when a timer fires. ```.
 
-* **Hover feature**
-1. Open "main.py" file.
-2. Move mouse pointer on position 6:12(print function).
-3. Wait hover popup is appeared with text ``` Prints the values to a stream, of to sys.stdout by default ```.
-
-**Go To Symbol**
-1. Open "main.py" file.
+* **Go To Symbol**
+1. Open "camel.xml" file.
 2. Start **Go To Symbol** feature by **Ctrl**+**F12** buttons or from **Assistant** menu.
 3. Wait for **Go To Symbol** form is opened with next lines:
 ```
-MyClass
-var
-variable
-function
-add
+<no id> symbols[2]
+<no id>
 ```
 4. Click on any of them and check that it correctly selected in file.
