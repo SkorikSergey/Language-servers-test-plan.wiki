@@ -2,7 +2,7 @@
 
 1. Create workspace from the **Node** stack with "**nodejs-hello-world**" project.
 2. Enable **Yaml** language server in the **Installers** tab.
-3. Start workspace. Set the YAML schema: 
+3. Start workspace. Set the **YAML** schema: 
     - Menu **Profile** -> **Preferences**;
     - Select **Yaml**->**Add Schema URl** button -> type ```kubernetes```. 
 3. Create "**openshift.yaml**" file with content:
@@ -218,7 +218,8 @@ status:
 2. Check ``` Finished language servers initialization, file path '/nodejs-hello-world/openshift.yaml' ``` message in the **dev-machine** console.
 
 * **Autocomplete feature**
-1. In the opened file launch autocomplete (Ctrl+Space). Make sure that kind value is present in the proposal widget, check document window with content:``` Kind is a string value representing the REST resource this object represents. Servers may infer this from the endpoint the client submits requests to. Cannot be updated. In CamelCase. More info: http://releases.k8s.io/HEAD/docs/devel/api-conventions.md#types-kinds. ``` Enter this value.
+1. From the project open "openshift.yml" file.
+1. In the opened file launch autocomplete (**Ctrl**+**Space**). Make sure that ```kind``` value is present in the proposal widget, check document window with content:``` Kind is a string value representing the REST resource this object represents. Servers may infer this from the endpoint the client submits requests to. Cannot be updated. In CamelCase. More info: http://releases.k8s.io/HEAD/docs/devel/api-conventions.md#types-kinds. ``` Enter this value.
 2. Launch autocomplete, select ``` PersistentVolume ```. Make sure that there is no errors.
 3. Go to the new line type ``` api ```, launch autocomplete,make sure that ``` apiVersion: ``` has been passed. Launch autocomplete, ``` v1 ``` value should be added.
 4. Go to the new line type ``` me ```. Launch autocomplete and check ``` metadata: ``` should be added.
@@ -226,11 +227,9 @@ status:
 
 * **Code validation feature, Comment line**
 1. Open "deployment.yaml" file.
-2. In the opened file launch autocomplete (Ctrl+Space). Make sure that kind value is present in the proposal widget, check document window with content: `Kind is a string value representing the REST resource this object represents. Servers may infer this from the endpoint the client submits requests to. Cannot be updated. In CamelCase. More info: http://releases.k8s.io/HEAD/docs/devel/api-conventions.md#types-kinds`. Enter this value.
-3. Launch autocomplete, select `PersistentVolume`. Make sure that there is no errors.
-4. Go to the new line type api, launch autocomplete,make sure that `apiVersion:` has been passed. Launch autocomplete, `v1` value should be added.
-5. Go to the new line type `me`. Launch autocomplete and check `metadata:` should be added. 
-6. Go to the beginning string and launch autocomplete. The error marker should appear. Remove the tabs. The YAML should be valid again.
+2. Add **'k'** symbol to 1,1 position and check that error marker is appeared. 
+3. Click on error marker and check **'Unexpected property kkind'** message.
+4. Restore content. Error marker should disappear. 
 
 * **Hover feature**
 1. Open "deployment.yaml" file.
@@ -239,7 +238,7 @@ status:
 
 * **Comment code feature:**
 1. Select any line of code.
-2. Comment this line by Ctrl+/ buttons and check that the line is commented.
+2. Comment this line by **Ctrl**+**/** buttons and check that the line is commented.
 3. Launch comment feature again and check that the line uncommented.
 
 **Go To Symbol**
