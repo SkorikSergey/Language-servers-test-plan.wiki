@@ -1,7 +1,7 @@
 ### Preconditions:
 
 1. Create workspace from the **Python** stack, with **console-python3-simple** project.
-2. Enable **Python** language server in the Installers tab and start the workspace.
+2. Enable **Python** language server in the **Installers** tab and start the workspace.
 3. Create "**calc.py**" file with content:
 ``` python
 import main.py
