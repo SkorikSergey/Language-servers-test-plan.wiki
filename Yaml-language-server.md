@@ -1,7 +1,7 @@
 ### Preconditions:
 
 1. Create workspace from the **Node** stack with "**nodejs-hello-world**" project.
-2. Enable **Yaml** language server in the **Installers** tab and start the workspace.
+2. Enable **Yaml** language server in the **Installers** tab.
 3. Start workspace. Set the YAMPL schema: 
     - Menu **Profile** -> **Preferences**;
     - Select **Yaml**->**Add Schema URl** button -> type ```kubernetes```. 
