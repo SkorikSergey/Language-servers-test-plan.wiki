@@ -1,6 +1,6 @@
 ### Preconditions:
 
-1. Create workspace from the **Java** stack, with **web-java-spring** project.
+1. Create workspace from the **Java** stack with **web-java-spring** project.
 2. Enable **Apache Camel** language server in the **Installers** tab and start the workspace.
 3. Create "**camel.xml**" file with content:
 ``` xml
