@@ -2,7 +2,7 @@
 
 1. Create workspace from the **Node** stack with "**nodejs-hello-world**" project.
 2. Enable **Yaml** language server in the **Installers** tab.
-3. Start workspace. Set the YAMPL schema: 
+3. Start workspace. Set the YAML schema: 
     - Menu **Profile** -> **Preferences**;
     - Select **Yaml**->**Add Schema URl** button -> type ```kubernetes```. 
 3. Create "**openshift.yaml**" file with content:
