@@ -75,8 +75,8 @@
 
 * **Autocomplete feature**
 1. Open "camel.xml" file.
-2. Move to 37:21 position and invoke **Ctrl** + **Space**. Select ``` timer:timerName ``` from the proposal menu. Check document docker window. 
-3. Make sure that content like: ``` The timer component is used for generating message exchanges when a timer fires. ```` is present. Paste the selected content (timer:timerName) from codeassist.
+2. Move to **37:21** position and invoke **Ctrl** + **Space**. Select ``` timer:timerName ``` from the proposal menu. Check document docker window. 
+3. Make sure that content like: ``` The timer component is used for generating message exchanges when a timer fires. ``` is present. Paste the selected content (timer:timerName) from codeassist.
 4. Type ?. Invoke codeassistant again by **Ctrl** + **Space**. Make sure that ``` fixedRate=false ``` fragment has been pasted properly.
 5. Type ``` &amp; ```. Invoke **codeassistant**, select ``` exchangePatterninto ``` proposal menu. Invoke **Ctrl** + **Space** again. Paste ``` InOnly ``` param.
 6. Check that content of line 37 is ```       <from uri="timer:timer:timerName?fixedRate=false&amp;exchangePattern=InOnly"/> ```
