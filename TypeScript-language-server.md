@@ -2,37 +2,43 @@
 
 1. Create workspace from the **Node** stack with **nodejs-hello-world** project.
 2. Enable **TypeScript** language server in the **Installers** tab and start the workspace.
-3. Create "**calc.py**" file with content:
-``` python
-import main.py
+3. Create “**Greeter.ts**” file with content:
+```typescript
+import {Print} from './testPrint'
 
-var2 = main.add(100, 200)
+class Greeter {
+    greeting: string;
+    constructor(message: string) {
+        this.greeting = message;
+    }
+    greet() {
+        return "Hello, " + this.greeting;
+    }
+    
+     testPrint(): void {
+        const printVar = new Print();
+        printVar.print("test print");
+    }
+}
+
+let greeter = new Greeter("world");
 
 ```
-4. Create “**towers.py**” file with content:
-``` python
-def towers(i, start, finish, middle):
-    if i > 0:
-        towers(i-1, start, middle, finish)
-        print('move disk from ', start, ' to ', finish)
-        towers  ( i-1, middle, finish, start   )
+4. Create "**printTest.ts**" with content:
+```typescript
+let name: string;
+export class Print {
 
-towers  ( 5, 'X', 'Z', 'Y'      )
+print (setVAlue: string): void 
+
+{
+    name = setVAlue;
+    console.log('<<:'+ name);
+}     
+    
+}
 ```
-5. Create "**main.py**" with content:
-``` python
 
-class MyClass:
-    var = 1
-    variable = "variable"
-
-    def function(self):
-        print("This is a message inside the class.")
-
-
-def add(a, b):
-    return a + b
-```
 ### Testing process
 
 * **Language server initialization**
@@ -52,12 +58,10 @@ def add(a, b):
 3. Close the "main.py" file. Repeat previous step using F4 key instead of **Assistant** -> **Find Definition** invocation.
 
 * **Code validation feature, Comment line**
-1. Open "calc.py" file.
+1. Open "Greeter.ts" file.
 2. Move cursor in **1:1** position.
 3. Type any symbol there and check that error marker is appeared. Click on error marker - the proposal widget should be show ``` invalid syntax ``` message. 
 4. Restore content. Error marker should disappear.
-5. Add empty line in the end of file and press **SPACE** button. Make sure that warning marker with message: ``` W293 blank line contains whitespace ``` in line 5 is present.
-6. Delete this line. The warning marker should disappear.
 7. Move cursor in line 3 position and comment this line by **Ctrl**+**/** buttons.
 8. Check that text in line 3 was changed from ``` var2 = main.add(100, 200) ``` to ``` #var2 = main.add(100, 200) ```.
 9. Uncomment this line by **Ctrl**+**/** buttons.
