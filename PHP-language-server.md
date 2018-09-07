@@ -20,10 +20,10 @@ function sayHello($name) {
 ?>
 
 ```
+
 ### Testing process
 
 * **Language server initialization**
-
 1. From the project open "index.php" file.
 2. Check ```Finished language servers initialization, file path '/web-php-simple/index.php'``` message in the **dev-machine** console.
 
@@ -49,18 +49,18 @@ function sayHello($name) {
 
 * **Hover feature**
 1. Open "index.php" file.
-2. Move mouse pointer on position 4:12(sayHello() function).
+2. Move mouse pointer on position **4:12**(sayHello() function).
 3. Wait hover popup is appeared with text ```<?php function sayHello($name) {```.
 
 **Find References**
 1. Open "index.php" file.
-2. Move mouse pointer on position 4:12.
+2. Move mouse pointer on position **4:12**.
 3. Start **Find References** feature by pressing **Alt**+**F7** buttons or from **Assistant** menu.
-4. Check that **Find References** panel is opened with ```/web-php-simple/index.php From:3:5 To:3:13``` result in it..
+4. Check that **Find References** panel is opened with ```/web-php-simple/index.php From:3:5 To:3:13``` result in it.
 
 **Signature Help**
 1. Open "index.php" file.
-2. Add a new line in positon 5 and type ```sayHello```.
+2. Add a new line in position 5 and type ```sayHello```.
 3. Type '(' symbol and wait for hover popup with ```(mixed $name)``` text.
 4. Delete the added line
 
