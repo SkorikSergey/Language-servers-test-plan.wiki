@@ -24,7 +24,7 @@ class Greeter {
 let greeter = new Greeter("world");
 
 ```
-4. Create "**printTest.ts**" with content:
+4. Create "**testPrint.ts**" with content:
 ```typescript
 let name: string;
 export class Print {
@@ -43,8 +43,8 @@ print (setVAlue: string): void
 
 * **Language server initialization**
 
-1. From the project open "main.py" file.
-2. Check ``` Finished language servers initialization, file path '/console-python3-simple/main.py' ``` message in the **dev-machine** console.
+1. From the project open "Greeter.ts" file.
+2. Check ```Finished language servers initialization, file path '/nodejs-hello-world/Greeter.ts'``` message in the **dev-machine** console.
 
 * **Autocomplete feature**
 1. Open "main.py" file.
@@ -91,9 +91,10 @@ towers(5, 'X', 'Z', 'Y')
 5. Check that the variable name was changed.
 
 **Find References**
-1. Open "towers.py" file.
-2. Start **Find References** feature by pressing **Alt**+**F7** buttons or from **Assistant** menu.
-3. Check that **Find References** panel is opened with correct list of references.
+1. Open "Greeter.ts" file.
+2. Move mouse pointer on position **4:12**.
+3. Start **Find References** feature by pressing **Alt**+**F7** buttons or from **Assistant** menu.
+4. Check that **Find References** panel is opened with ```/nodejs-hello-world/Greeter.ts From:3:4 To:3:12``` result in it.
 
 **Signature Help**
 1. Open "calc.py" file.
@@ -102,11 +103,19 @@ towers(5, 'X', 'Z', 'Y')
 4. Delete added line
 
 **Go To Symbol**
-1. Open "main.py" file.
+1. Open "Greeter.ts" file.
 2. Start **Go To Symbol** feature by **Ctrl**+**F12** buttons or from **Assistant** menu.
 3. Wait for **Go To Symbol** form is opened with next lines:
 ```
-
+"Greeter" symbols(9)
+greeter
+Greeter
+constructor
+greet
+greeting
+testPrint
+printVar
+Print
 ```
 4. Click on any of them and check that it correctly selected in file.
 
