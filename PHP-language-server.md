@@ -2,100 +2,80 @@
 
 1. Create workspace from the **PHP** stack with **web-php-simple ** project.
 2. Enable **PHP** language server in the **Installers** tab and start the workspace.
-3. Create "**calc.py**" file with content:
-``` python
-import main.py
+3. Create "**index.php**" file with content:
+``` php
+<?php include 'lib.php';?>
 
-var2 = main.add(100, 200)
+<?php
+echo sayHello("man");
+?>
 
 ```
-4. Create “**towers.py**” file with content:
-``` python
-def towers(i, start, finish, middle):
-    if i > 0:
-        towers(i-1, start, middle, finish)
-        print('move disk from ', start, ' to ', finish)
-        towers  ( i-1, middle, finish, start   )
+4. Create "**lib.php**" file with content:
+``` php
+<?php
+function sayHello($name) {
+    return "Hello, $name";
+}
+?>
 
-towers  ( 5, 'X', 'Z', 'Y'      )
-```
-5. Create "**main.py**" with content:
-``` python
-
-class MyClass:
-    var = 1
-    variable = "variable"
-
-    def function(self):
-        print("This is a message inside the class.")
-
-
-def add(a, b):
-    return a + b
 ```
 ### Testing process
 
 * **Language server initialization**
 
-1. From the project open "main.py" file.
-2. Check ``` Finished language servers initialization, file path '/console-python3-simple/main.py' ``` message in the **dev-machine** console.
+1. From the project open "index.php" file.
+2. Check ```Finished language servers initialization, file path '/web-php-simple/index.php'``` message in the **dev-machine** console.
 
 * **Autocomplete feature**
-1. Open "main.py" file.
-2. In the last line type code fragment like ``` myobjectx = MyClass() ```.
-3. Press **ENTER** button, type "myobjectx." and than **Ctrl**+**Space** buttons. Make sure that **function**, **var** and **variable** fields are available from the class in the proposal menu.
+1. Open "index.php" file.
+2. Add a new line in line **5** and type ```$color = "blue";```.
+3. Press **ENTER** button, type "$" and than **Ctrl**+**Space** buttons. The ```color``` fragment should be offered.
 4. Delete added lines
 
 * **Find definition feature**
-1. Open "calc.py" file.
-2. Set cursor to **3:15** position and invoke **Assistant** -> **Find Definition**. The "main.py" file should be opened and **add** function should be selected.
-3. Close the "main.py" file. Repeat previous step using F4 key instead of **Assistant** -> **Find Definition** invocation.
+1. Open "index.php" file.
+2. Set cursor to **3:15** position and invoke **Assistant** -> **Find Definition**. The "lib.php" file should be opened and **sayHello** function should be selected.
+3. Close the "lib.php" file. Repeat previous step using F4 key instead of **Assistant** -> **Find Definition** invocation.
 
 * **Code validation feature, Comment line**
-1. Open "calc.py" file.
-2. Move cursor in **1:1** position.
-3. Type any symbol there and check that error marker is appeared. Click on error marker - the proposal widget should be show ``` invalid syntax ``` message. 
+1. Open "index.php" file.
+2. Move cursor in **4:1** position.
+3. Type any symbol there and check that error marker is appeared. Click on error marker - the proposal widget should be show ```; expected``` message. 
 4. Restore content. Error marker should disappear.
-5. Add empty line in the end of file and press **SPACE** button. Make sure that warning marker with message: ``` W293 blank line contains whitespace ``` in line 5 is present.
-6. Delete this line. The warning marker should disappear.
-7. Move cursor in line 3 position and comment this line by **Ctrl**+**/** buttons.
-8. Check that text in line 3 was changed from ``` var2 = main.add(100, 200) ``` to ``` #var2 = main.add(100, 200) ```.
-9. Uncomment this line by **Ctrl**+**/** buttons.
+5. Move cursor in line 4 position and comment this line by **Ctrl**+**/** buttons.
+6. Check that text in line 4 was changed from ```echo sayHello("man");``` to ```//echo sayHello("man");```.
+7. Uncomment this line by **Ctrl**+**/** buttons.
 
 * **Hover feature**
-1. Open "main.py" file.
-2. Move mouse pointer on position 6:12(print function).
-3. Wait hover popup is appeared with text ``` Prints the values to a stream, of to sys.stdout by default ```.
+1. Open "index.php" file.
+2. Move mouse pointer on position 4:12(sayHello() function).
+3. Wait hover popup is appeared with text ```<?php function sayHello($name) {```.
 
 **Find References**
-1. Open "towers.py" file.
-2. Start **Find References** feature by pressing **Alt**+**F7** buttons or from **Assistant** menu.
-3. Check that **Find References** panel is opened with correct list of references.
+1. Open "index.php" file.
+2. Move mouse pointer on position 4:12.
+3. Start **Find References** feature by pressing **Alt**+**F7** buttons or from **Assistant** menu.
+4. Check that **Find References** panel is opened with ```/web-php-simple/index.php From:3:5 To:3:13``` result in it..
 
 **Signature Help**
-1. Open "calc.py" file.
-2. Type ``` main.add ``` on line 4.
-3. Type '(' symbol and wait for hover popup with ``` add(a,b) ``` text.
-4. Delete added line
+1. Open "index.php" file.
+2. Add a new line in positon 5 and type ```sayHello```.
+3. Type '(' symbol and wait for hover popup with ```(mixed $name)``` text.
+4. Delete the added line
 
 **Go To Symbol**
-1. Open "main.py" file.
+1. Open "lib.php" file.
 2. Start **Go To Symbol** feature by **Ctrl**+**F12** buttons or from **Assistant** menu.
-3. Wait for **Go To Symbol** form is opened with next lines:
+3. Wait for **Go To Symbol** form is opened with next line:
 ```
-MyClass
-var
-variable
-function
-add
+sayHello symbols(1)
 ```
-4. Click on any of them and check that it correctly selected in file.
+4. Click on it and check that it correctly selected in file.
 
 **Find Project Symbol**
-1. Open "towers.go" file.
+1. Open "index.php" file.
 2. Start **Find Project Symbol** feature by **Alt**+**N** buttons or from **Assistant** menu.
-3. Type ```Print``` in **Find Project Symbol** form input.
-4. Wait for ```Print /desktop-go-simple/print.go``` line.
-5. Type ```hanoi``` in **Find Project Symbol** form input.
-6. Wait for ```hanoi /desktop-go-simple/towers.go``` line.
-7. Click on any of them and check that it correctly selected in file.
+3. Type ```say``` in **Find Project Symbol** form input.
+4. Wait for ```sayHello /web-php-simple/lib.php``` line.
+5. Click on it and check that it correctly selected in file.
