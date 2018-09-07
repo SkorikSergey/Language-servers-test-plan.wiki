@@ -1,6 +1,6 @@
 ### Preconditions:
 
-1. Create workspace from the **PHP** stack with **web-php-simple ** project.
+1. Create workspace from the **PHP** stack with **web-php-simple** project.
 2. Enable **PHP** language server in the **Installers** tab and start the workspace.
 3. Create "**index.php**" file with content:
 ``` php
