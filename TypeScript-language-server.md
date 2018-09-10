@@ -47,45 +47,44 @@ print (setVAlue: string): void
 2. Check ```Finished language servers initialization, file path '/nodejs-hello-world/Greeter.ts'``` message in the **dev-machine** console.
 
 * **Autocomplete feature**
-1. Open "main.py" file.
-2. In the last line type code fragment like ``` myobjectx = MyClass() ```.
-3. Press **ENTER** button, type "myobjectx." and than **Ctrl**+**Space** buttons. Make sure that **function**, **var** and **variable** fields are available from the class in the proposal menu.
-4. Delete added lines
+1. Open "Greeter.ts" file.
+2. Add empty line after the code and type ```greeter.```. Sent **Ctrl**+**Space**. Make sure that ```greet()``` function and ```greeting``` field are present in the proposal panel.
+3. Delete the added line.
 
 * **Find definition feature**
-1. Open "calc.py" file.
-2. Set cursor to **3:15** position and invoke **Assistant** -> **Find Definition**. The "main.py" file should be opened and **add** function should be selected.
-3. Close the "main.py" file. Repeat previous step using F4 key instead of **Assistant** -> **Find Definition** invocation.
+1. Open "Greeter.ts" file.
+2. Set cursor to **14:20** position and invoke **Assistant** -> **Find Definition**. The "testPrint.ts" file should be opened and **add** function should be selected.
+3. Close the "testPrint.ts" file. Repeat previous step using **F4** key instead of **Assistant** -> **Find Definition** invocation.
 
 * **Code validation feature, Comment line**
 1. Open "Greeter.ts" file.
 2. Move cursor in **1:1** position.
-3. Type any symbol there and check that error marker is appeared. Click on error marker - the proposal widget should be show ``` invalid syntax ``` message. 
+3. Add space into keyword class like: ```c lass```. Make sure that error markers have appeared. Click on first marker and check the message like: ```cannot find lass```.
 4. Restore content. Error marker should disappear.
-7. Move cursor in line 3 position and comment this line by **Ctrl**+**/** buttons.
-8. Check that text in line 3 was changed from ``` var2 = main.add(100, 200) ``` to ``` #var2 = main.add(100, 200) ```.
+7. Move cursor in line 1 position and comment this line by **Ctrl**+**/** buttons.
+8. Check that text in line 1 was changed from ```import {Print} from './testPrint'``` to ```//import {Print} from './testPrint'```.
 9. Uncomment this line by **Ctrl**+**/** buttons.
 
 * **Format code feature**
-1. Open "towers.py" file.
-2. Select all text on line 7.
-3. Start **Format** option from context menu;
-4. Check that the file content after full file formatting was changed to:
-```python
-def towers(i, start, finish, middle):
-    if i > 0:
-        towers(i-1, start, middle, finish)
-        print('move disk from ', start, ' to ', finish)
-        towers(i-1, middle, finish, start)
+1. Open "Greeter.ts" file.
+2. Start **Format** option from context menu;
+4. Check that the file content after formatting was changed to:
+```typescript
+let name: string;
+export class Print {
 
+    print(setVAlue: string): void {
+        name = setVAlue;
+        console.log('<<:' + name);
+    }
 
-towers(5, 'X', 'Z', 'Y')
+}
 
 ```
 
 **Rename**
-1. Open "main.py" file.
-2. Select "var" variable.
+1. Open "testPrint.ts" file.
+2. Select "name" variable.
 3. Start **Rename** feature by **Ctrl+F6** or from **Assistant** menu.
 4. Type new variable name.
 5. Check that the variable name was changed.
@@ -94,11 +93,11 @@ towers(5, 'X', 'Z', 'Y')
 1. Open "Greeter.ts" file.
 2. Move mouse pointer on position **4:12**.
 3. Start **Find References** feature by pressing **Alt**+**F7** buttons or from **Assistant** menu.
-4. Check that **Find References** panel is opened with ```/nodejs-hello-world/Greeter.ts From:3:4 To:3:12``` result in it.
+4. Check that **Find References** panel is opened with ```/nodejs-hello-world/Greeter.ts From:4:5 To:4:13``` result in it.
 
 **Signature Help**
-1. Open "calc.py" file.
-2. Type ``` main.add ``` on line 4.
+1. Open "Greeter.ts" file.
+2. Add empty line after the code and type ```greeter.```. 
 3. Type '(' symbol and wait for hover popup with ``` add(a,b) ``` text.
 4. Delete added line
 
@@ -120,8 +119,8 @@ Print
 4. Click on any of them and check that it correctly selected in file.
 
 **Find Project Symbol**
-1. Open "index.php" file.
+1. Open "Greeter.ts" file.
 2. Start **Find Project Symbol** feature by **Alt**+**N** buttons or from **Assistant** menu.
-3. Type ```say``` in **Find Project Symbol** form input.
-4. Wait for ```sayHello /web-php-simple/lib.php``` line.
+3. Type ```print``` in **Find Project Symbol** form input.
+4. Wait for ```testPrint /nodejs-hello-world/Greeter.ts``` line.
 5. Click on it and check that it correctly selected in file.
