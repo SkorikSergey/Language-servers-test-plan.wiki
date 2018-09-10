@@ -19,7 +19,7 @@ func    print(   ) {
 }
 
 ```
-3. Create "**main.go**" file with content:
+4. Create "**main.go**" file with content:
 ``` go
 
 package main
@@ -34,7 +34,7 @@ func main() {
 }
 
 ```
-3. Create "**print.go**" file with content:
+5. Create "**print.go**" file with content:
 ``` go
 package main
 
@@ -52,7 +52,7 @@ func Print(color string, s string) {
 }
 
 ```
-3. Create "**towers.go**" file with content:
+6. Create "**towers.go**" file with content:
 ``` go
 package main
 
@@ -104,9 +104,9 @@ func main() {
 2. Move cursor in **1:1** position.
 3. Type `p` symbol there and check that error marker is appeared. Click on error marker - the proposal widget should be show ```expected 'package', found 'IDENT' ppackage``` message. 
 4. Restore content. Error marker should disappear.
-7. Move cursor in line 1 position and comment this line by **Ctrl**+**/** buttons.
-8. Check that text in line 3 was changed from ```package main``` to ```//package main```.
-9. Uncomment this line by **Ctrl**+**/** buttons.
+5. Move cursor in line 1 position and comment this line by **Ctrl**+**/** buttons.
+6. Check that text in line 3 was changed from ```package main``` to ```//package main```.
+7. Uncomment this line by **Ctrl**+**/** buttons.
 
 * **Hover feature**
 1. Open "towers.go" file.
