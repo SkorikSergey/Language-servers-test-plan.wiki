@@ -1,7 +1,7 @@
 ### Preconditions:
 
 1. Create workspace from the **C++** stack with **console-cpp-simple** project.
-2. Enable **Clang** language server in the **Installers** tab and start the workspace.
+2. Enable **Clangd** language server in the **Installers** tab and start the workspace.
 3. Create "**hello.cc**" file with content:
 ``` cpp
 #include <iostream>
@@ -58,8 +58,8 @@ int main()
 * **Code validation feature, Autocomplete feature**
 1. Open "hello.cc" file.
 2. Add a new line in line 6. Type `std::`. Make sure that error marker with ```expected unqualified-id``` message appears. 
-3. Type ```std::cou``` and launch code assistant by Ctrl+Space. Select ```cout Outstream``` from the proposal menu. Type ```<< "Hello World!;"``` Make sure that there is no any errors. 
-4. Erase ```std::```. Make sure that error marker appears in line 7. Add ```using namespace std;```in the line 5. Make sure that there is no any errors.
+3. Type ```std::cou``` and launch code assistant by Ctrl+Space. Select ```cout outstream``` from the proposal menu. Type ```<< "Hello World!;"``` Make sure that there is no any errors. 
+4. Erase ```std::```. Make sure that error marker appears in line 6. Add ```using namespace std;```in the line 2. 5. Make sure that there is no any errors.
 
 * **Find definition feature**
 1. Open "hello.cpp" file.
@@ -81,7 +81,7 @@ int main()
   int x = 4;
 ```
 5. Open "iseven.cpp" file.
-6. Click anywhere is file to unselect text and start **Format** option from context menu again.
+6. Start **Format** option from context menu.
 7. Check that the file content after full file formatting was changed to:
 ```cpp
 int isEven(int x) { return x % 2 == 0; }
@@ -90,13 +90,12 @@ int isEven(int x) { return x % 2 == 0; }
 **Rename**
 1. Open "hello.cpp" file.
 2. Select "x" variable.
-3. Start **Rename** feature by **Ctrl+F6** or from **Assistant** menu.
+3. Start **Rename** feature by **Shift+F6** or from **Assistant** menu.
 4. Type new variable name.
 5. Check that the variable name was changed.
 
 **Signature Help**
 1. Open "hello.cpp" file.
-2. Add a new line in line 6.
-3. Type ```isEven``` on line 4.
-4. Type '(' symbol and wait for hover popup with ```isEven(int arg)->int``` text.
-5. Delete added line.
+2. Add a new line in line 8 and type ```isEven```.
+3. Type '(' symbol and wait for hover popup with ```isEven(int arg)->int``` text.
+4. Delete added line.
