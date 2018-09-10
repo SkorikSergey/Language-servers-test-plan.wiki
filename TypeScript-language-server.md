@@ -53,7 +53,7 @@ print (setVAlue: string): void
 
 * **Find definition feature**
 1. Open "Greeter.ts" file.
-2. Set cursor to **14:20** position and invoke **Assistant** -> **Find Definition**. The "testPrint.ts" file should be opened and **add** function should be selected.
+2. Set cursor to **14:20** position and invoke **Assistant** -> **Find Definition**. The "testPrint.ts" file should be opened and **print** function should be selected.
 3. Close the "testPrint.ts" file. Repeat previous step using **F4** key instead of **Assistant** -> **Find Definition** invocation.
 
 * **Code validation feature, Comment line**
