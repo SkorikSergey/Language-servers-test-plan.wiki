@@ -48,7 +48,7 @@ print (setVAlue: string): void
 
 * **Autocomplete feature**
 1. Open "Greeter.ts" file.
-2. Add empty line after the code and type ```greeter.```. Sent **Ctrl**+**Space**. Make sure that ```greet()``` function and ```greeting``` field are present in the proposal panel.
+2. Add empty line after the code and type ```greeter.```. Sent **Ctrl**+**Space**. Make sure that ```greet``` function and ```greeting``` field are present in the proposal panel.
 3. Delete the added line.
 
 * **Find definition feature**
@@ -59,7 +59,7 @@ print (setVAlue: string): void
 * **Code validation feature, Comment line**
 1. Open "Greeter.ts" file.
 2. Move cursor in **3:2** position.
-3. Add space into keyword class like: ```c lass```. Make sure that error markers have appeared. Click on first marker and check the message like: ```cannot find lass```.
+3. Add space into keyword class like: ```c lass```. Make sure that error markers have appeared. Click on first marker and check the message like: ```Cannot find name 'lass'.```.
 4. Restore content. Error marker should disappear.
 7. Move cursor in line 1 position and comment this line by **Ctrl**+**/** buttons.
 8. Check that text in line 1 was changed from ```import {Print} from './testPrint'``` to ```//import {Print} from './testPrint'```.
