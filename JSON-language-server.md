@@ -12,9 +12,9 @@
 * **Code validation feature**
 1. Open "package.json" file.
 2. Remove `,` symbol in line **8**. Make sure that error marker appears. Click on the marker and check message like `Expected '(end)' and instead saw ':'.`in the proposal window. 
-3. Hover mouse on "author" text and wait for hover popup with ```Expected comma or closing brace``` text. Return the just deleted coma and wait disappearance the marker. 
+3. Hover mouse on "author" text and wait for hover popup with ```Expected comma or closing brace``` text. Return the just deleted coma and wait disappearance of the marker. 
 4. Go to the line **9** and add fragment like: `"newObj":[1,2,3],`. Make sure that json file does not have any errors.
-5. Add this object again and check error marker with ```Duplicate object key``` message.
+5. Add this object again and check error marker with ```Duplicate object key``` message. Delete just add object and check wait disappearance of the marker.
 6. Go to the line **6** and press **ENTER**. Add `"newObj":[1,2,3],` object and check there is not any errors.
 
 * **Hover feature**
