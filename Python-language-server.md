@@ -108,7 +108,7 @@ towers(5, 'X', 'Z', 'Y')
 1. Open "calc.py" file.
 2. Select ```var2``` variable.
 2. Start **Find References** feature by pressing **Alt**+**F7** buttons or from **Assistant** menu.
-3. Check that Find References panel is opened with ```/console-python3-simple/calc.py From:3:0 To:3:5``` result in it..
+3. Check that Find References panel is opened with ```/console-python3-simple/calc.py From:3:0 To:3:5``` result in it.
 
 **Signature Help**
 1. Open "calc.py" file.
