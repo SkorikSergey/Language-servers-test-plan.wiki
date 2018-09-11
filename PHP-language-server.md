@@ -31,11 +31,11 @@ function sayHello($name) {
 1. Open "index.php" file.
 2. Add a new line in line **5** and type ```$color = "blue";```.
 3. Press **ENTER** button, type "$" and than **Ctrl**+**Space** buttons. The ```color``` fragment should be offered.
-4. Delete added lines
+4. Delete the added lines
 
 * **Find definition feature**
 1. Open "index.php" file.
-2. Set cursor to **3:15** position and invoke **Assistant** -> **Find Definition**. The "lib.php" file should be opened and **sayHello** function should be selected.
+2. Set cursor to **4:10** position and invoke **Assistant** -> **Find Definition**. The "lib.php" file should be opened and **sayHello** function should be selected.
 3. Close the "lib.php" file. Repeat previous step using F4 key instead of **Assistant** -> **Find Definition** invocation.
 
 * **Code validation feature, Comment line**
@@ -56,7 +56,7 @@ function sayHello($name) {
 1. Open "index.php" file.
 2. Move mouse pointer on position **4:12**.
 3. Start **Find References** feature by pressing **Alt**+**F7** buttons or from **Assistant** menu.
-4. Check that **Find References** panel is opened with ```/web-php-simple/index.php From:3:5 To:3:13``` result in it.
+4. Check that **Find References** panel is opened with ```/web-php-simple/index.php From:4:6 To:4:14``` result in it.
 
 **Signature Help**
 1. Open "index.php" file.
