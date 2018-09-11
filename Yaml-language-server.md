@@ -5,7 +5,7 @@
 3. Start workspace. Set the **YAML** schema: 
     - Menu **Profile** -> **Preferences**;
     - Select **Yaml**->**Add Schema URl** button -> type ```kubernetes```. 
-3. Create "**openshift.yaml**" file with content:
+3. Create "**openshift.yaml**".
 4. Create “**deployment.yaml**” file with content:
 ```
 apiVersion: v1
@@ -214,21 +214,21 @@ status:
 ### Testing process
 
 * **Language server initialization**
-1. From the project open "deployment.yml" file.
+1. From the project open "openshift.yml" file.
 2. Check ``` Finished language servers initialization, file path '/nodejs-hello-world/openshift.yaml' ``` message in the **dev-machine** console.
 
 * **Autocomplete feature**
 1. From the project open "openshift.yml" file.
 1. In the opened file launch autocomplete (**Ctrl**+**Space**). Make sure that ```kind``` value is present in the proposal widget, check document window with content:``` Kind is a string value representing the REST resource this object represents. Servers may infer this from the endpoint the client submits requests to. Cannot be updated. In CamelCase. More info: http://releases.k8s.io/HEAD/docs/devel/api-conventions.md#types-kinds. ``` Enter this value.
 2. Launch autocomplete, select ``` PersistentVolume ```. Make sure that there is no errors.
-3. Go to the new line type ``` api ```, launch autocomplete,make sure that ``` apiVersion: ``` has been passed. Launch autocomplete, ``` v1 ``` value should be added.
-4. Go to the new line type ``` me ```. Launch autocomplete and check ``` metadata: ``` should be added.
+3. Go to the new line type ``` api ```, launch autocomplete, make sure that ``` apiVersion: ``` has been passed. Launch autocomplete, ``` v1 ``` value should be added.
+4. Go to the new line and type ``` me ```. Launch autocomplete and check that ``` metadata: ``` should be added.
 5. Go to the beginning string and launch autocomplete. The error marker should appear. Remove the tabs. The YAML should be valid again.
 
 * **Code validation feature, Comment line**
 1. Open "deployment.yaml" file.
 2. Add **'a'** symbol to **1:1** position and check that error marker is appeared. 
-3. Click on error marker and check ```Unexpected property aapiVersion``` message.
+3. Click on the error marker and check ```Unexpected property aapiVersion``` message.
 4. Restore content. Error marker should disappear. 
 
 * **Hover feature**
