@@ -100,7 +100,7 @@ towers(5, 'X', 'Z', 'Y')
 **Rename**
 1. Open "main.py" file.
 2. Select "var" variable.
-3. Start **Rename** feature by **Ctrl+F6** or from **Assistant** menu.
+3. Start **Rename** feature by **Shift+F6** or from **Assistant** menu.
 4. Type new variable name.
 5. Check that the variable name was changed.
 
