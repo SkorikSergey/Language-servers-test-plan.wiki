@@ -96,7 +96,7 @@ func main() {
 
 * **Find definition feature**
 1. Open "towers.go" file.
-2. Set cursor to `Print` and invoke **Assistant** -> **Find Definition**. The "print.go" file should be opened and function `Print` should be selected.
+2. Set cursor to 12:5 position and invoke **Assistant** -> **Find Definition**. The "print.go" file should be opened and function `Print` should be selected.
 3. Close the `print.go` file. And repeat previous step using F4 key instead of **Assistant** -> **Find Definition** invocation.
 
 * **Code validation feature, Comment line**
@@ -110,13 +110,13 @@ func main() {
 
 * **Hover feature**
 1. Open "towers.go" file.
-2. Move mouse pointer on position **8:15**
+2. Move mouse pointer on position **12:15**
 3. Wait hover popup is appeared with text ```const COLOR_YELLOW string = "\x1b[33;1m "```.
 4. Move mouse pointer on position **22:8**
 5. Wait hover popup is appeared with text ```main redeclared in this block previous declaration at```.
 
 * **Format code feature**
-1. Open "print.go" file.
+1. Open "format.go" file.
 2. Start **Format** option from context menu;
 3. Check that the file content was changed to:
 ```go
@@ -124,29 +124,27 @@ package main
 
 import (
 	"fmt"
+	"math"
 )
 
-const COLOR_RED = "\x1b[31;1m "
-const COLOR_GREEN = "\x1b[32;1m "
-const COLOR_YELLOW = "\x1b[33;1m "
-const COLOR_BLACK = "\x1b[34;1m "
-
-func Print(color string, s string) {
-	fmt.Printf("%s %s\n", color, s)
+func print() {
+	fmt.Printf("Hello, world. Sqrt(2) = %v\n", math.Sqrt(2))
 }
+
 ```
 
 **Rename**
 1. Open "towers.py" file.
 2. Select "n" variable in line **10**.
-3. Start **Rename** feature by **Ctrl**+**F6** or from **Assistant** menu.
+3. Start **Rename** feature by **Shift**+**F6** or from **Assistant** menu.
 4. Type new variable name.
 5. Check that the variable name was changed.
 
 **Find References**
 1. Open "towers.py" file.
+2. Select ```count``` variable
 2. Start **Find References** feature by pressing **Alt**+**F7** buttons or from **Assistant** menu.
-3. Check that **Find References** panel is opened with correct list of references.
+3. Check that Find References panel is opened with ```/desktop-go-simple/towers.go From:7:5 To:7:10``` result in it.
 
 **Signature Help**
 1. Open "towers.go" file.
