@@ -85,7 +85,7 @@ export class Print {
 **Rename**
 1. Open "Greeter.ts" file.
 2. Select ```printVar``` variable.
-3. Start **Rename** feature by **Ctrl+F6** or from **Assistant** menu.
+3. Start **Rename** feature by **Shift+F6** or from **Assistant** menu.
 4. Type new variable name.
 5. Check that the variable name was changed.
 
