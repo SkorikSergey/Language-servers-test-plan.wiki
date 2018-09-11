@@ -56,7 +56,7 @@ def add(a, b):
 2. Move cursor in **1:1** position.
 3. Type any symbol there and check that error marker is appeared. Click on error marker - the proposal widget should be show ``` invalid syntax ``` message. 
 4. Restore content. Error marker should disappear.
-5. Add empty line in the end of file and press **SPACE** button. Make sure that warning marker with message: ``` W293 blank line contains whitespace ``` in line 5 is present.
+5. Add empty line in the end of file and press **SPACE** button. Make sure that warning marker with message: ``` W293 blank line contains whitespace ``` in line 4 is present.
 6. Delete this line. The warning marker should disappear.
 7. Move cursor in line 3 position and comment this line by **Ctrl**+**/** buttons.
 8. Check that text in line 3 was changed from ``` var2 = main.add(100, 200) ``` to ``` #var2 = main.add(100, 200) ```.
@@ -83,7 +83,7 @@ def towers(i, start, finish, middle):
 towers(5, 'X', 'Z', 'Y')
 
 ```
-5. Click anywhere is file to unselect text and start **Format** option from context menu again.
+5. Start **Format** option from context menu again.
 4. Check that the file content after full file formatting was changed to:
 ```python
 def towers(i, start, finish, middle):
@@ -105,9 +105,10 @@ towers(5, 'X', 'Z', 'Y')
 5. Check that the variable name was changed.
 
 **Find References**
-1. Open "towers.py" file.
+1. Open "calc.py" file.
+2. Select ```var2``` variable.
 2. Start **Find References** feature by pressing **Alt**+**F7** buttons or from **Assistant** menu.
-3. Check that **Find References** panel is opened with correct list of references.
+3. Check that Find References panel is opened with ```/console-python3-simple/calc.py From:3:0 To:3:5``` result in it..
 
 **Signature Help**
 1. Open "calc.py" file.
@@ -120,13 +121,10 @@ towers(5, 'X', 'Z', 'Y')
 2. Start **Go To Symbol** feature by **Ctrl**+**F12** buttons or from **Assistant** menu.
 3. Wait for **Go To Symbol** form is opened with next lines:
 ```
-MyClass
+MyClass symbols(5)
 var
 variable
 function
 add
 ```
 4. Click on any of them and check that it correctly selected in file.
-
-**Find Project Symbol**
-Not supported by Python language server.
