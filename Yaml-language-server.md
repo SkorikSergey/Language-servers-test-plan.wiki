@@ -223,7 +223,6 @@ status:
 2. Launch autocomplete, select ``` PersistentVolume ```. Make sure that there is no errors.
 3. Go to the new line type ``` api ```, launch autocomplete, make sure that ``` apiVersion: ``` has been passed. Launch autocomplete, ``` v1 ``` value should be added.
 4. Go to the new line and type ``` me ```. Launch autocomplete and check that ``` metadata: ``` should be added.
-5. Go to the beginning string and launch autocomplete. The error marker should appear. Remove the tabs. The YAML should be valid again.
 
 * **Code validation feature, Comment line**
 1. Open "deployment.yaml" file.
