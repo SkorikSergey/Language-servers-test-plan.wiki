@@ -39,20 +39,20 @@ Make sure that Startup.cs file is opened and cursor has been placed to checkMess
 1. Open "Program.cs" file.
 2. Hover cursor on ```Build```. Make sure that hovering works without duplicated items. In the widget we should get next: ```IWebHost IWebHostBuilder.Build() Builds an Microsoft.AspNetCore.Hosting.IWebHost which hosts a web application.```
 
-**Rename**
+**Rename** TODO
 1. Open "Program.cs" file.
-2. Select "n" variable in line **10**.
+2. Select "" variable in line ****.
 3. Start **Rename** feature by **Shift**+**F6** or from **Assistant** menu.
 4. Type new variable name.
 5. Check that the variable name was changed.
 
-**Signature Help**
+**Signature Help** TODO
 1. Open "Program.cs" file.
-2. Type ```hanoi``` on line 24.
-3. Type '(' symbol and wait for hover popup with ```hanoi(n int, a, b, c string)``` text.
+2. Type `````` on line .
+3. Type '(' symbol and wait for hover popup with `````` text.
 4. Delete added line.
 
-**Go To Symbol**
+**Go To Symbol** TODO
 1. Open "Program.cs" file.
 2. Start **Go To Symbol** feature by **Ctrl**+**F12** buttons or from **Assistant** menu.
 3. Wait for **Go To Symbol** form is opened with next lines:
