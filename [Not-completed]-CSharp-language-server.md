@@ -2,11 +2,6 @@
 
 1. Create workspace from the **.NET** stack with **.NET** project.
 2. Enable **C#** language server in the **Installers** tab and start the workspace.
-3. Create "****" file with content:
-``` 
-
-
-```
 
 ### Testing process
 
@@ -14,31 +9,35 @@
 1. From the project open "Program.cs" file.
 2. Check ```Finished language servers initialization, file path '/dotnet-web-simple/Program.cs'``` message in the **dev-machine** console.
 
-* **Autocomplete feature**
+* **Code validation feature, Comment line, Autocomplete feature**
 1. Open "Program.cs" file.
-2. Create a new line on line 10.
-3. Add `fmt.P` code and launch autocomplete by Ctrl+Space.
-4. Check that proposal `Printf`is present.
-5. Delete created line.
+2. Make sure that code is validated by LS. We should have info markers in the 1-5 and 8,9 positions. Hover curso for instance on the first maker. Make sure that hint contains ```Unnecessary using directive```.
+3. Remove ```;``` from the ```Build();``` - the error marker should appear. Undo changes the error marker should disappear. 
+4. Remove ```Build``` till ```.``` symbol. Invoke autocomplete (Ctrl+Space). Make sure that ```Build``` is present in the widget. 
+5. Hover cursor on ```Build```. Make sure that docker window with ```Builds an Microsoft.AspNetCore.Hosting.IWebHost which hosts a web application.``` has been opened.
+6. Paste ```Build``` and complete ```Build()```;
+7. Move cursor in line 1 position and comment this line by **Ctrl**+**/** buttons.
+8. Check that text in line 3 was changed from ```package main``` to ```//package main```.
+9. Uncomment this line by **Ctrl**+**/** buttons.
 
 * **Find definition feature**
-1. Open "" file.
-2. Set cursor to 12:5 position and invoke **Assistant** -> **Find Definition**. The "print.go" file should be opened and function `Print` should be selected.
-3. Close the `print.go` file. And repeat previous step using F4 key instead of **Assistant** -> **Find Definition** invocation.
-
-* **Code validation feature, Comment line**
-1. Open "Program.cs" file.
-2. Move cursor in **1:1** position.
-3. Type `p` symbol there and check that error marker is appeared. Click on error marker - the proposal widget should be show ```expected 'package', found 'IDENT' ppackage``` message. 
-4. Restore content. Error marker should disappear.
-5. Move cursor in line 1 position and comment this line by **Ctrl**+**/** buttons.
-6. Check that text in line 3 was changed from ```package main``` to ```//package main```.
-7. Uncomment this line by **Ctrl**+**/** buttons.
+1. Open "Startup.cs" file.
+2. Add new method in the body of ```Startup``` class:
+```
+public static String checkMessage(){
+            return "Message has been checked";
+        }
+```
+3. Add instance of the ```Startup.cs``` class into ```Program.cs``` in next way:
+set cursor into the body of Main method of Program.cs and create invocation like:
+```Startup.checkMessage();```
+4. Set cursor on the ```checkMessage``` and invoke go to the definition by F4
+Make sure that Startup.cs file is opened and cursor has been placed to checkMessagemethod.
+5. Set cursor to ```Build();``` and invoke the go to the definition again. Make sure that ```IWebHostBuilder``` has been opened and cursor was set to the Build position (Clarify this usecase because this feature may be unavailable)
 
 * **Hover feature**
 1. Open "Program.cs" file.
-2. Move mouse pointer on position **12:15**
-3. Wait hover popup is appeared with text ```const COLOR_YELLOW string = "\x1b[33;1m "```.
+2. Hover cursor on ```Build```. Make sure that hovering works without duplicated items. In the widget we should get next: ```IWebHost IWebHostBuilder.Build() Builds an Microsoft.AspNetCore.Hosting.IWebHost which hosts a web application.```
 
 **Rename**
 1. Open "Program.cs" file.
@@ -58,9 +57,6 @@
 2. Start **Go To Symbol** feature by **Ctrl**+**F12** buttons or from **Assistant** menu.
 3. Wait for **Go To Symbol** form is opened with next lines:
 ```
-main symbols(4)
-count
-hanoi
-main
+
 ```
 4. Click on any of them and check that it correctly selected in file.
